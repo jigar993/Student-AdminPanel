@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* Dark theme (default) */
+  --bg-color: #0b0f19;
+  --bg-gradient: radial-gradient(circle at 50% 0%, #1a233a 0%, #0b0f19 75%);
+  --card-bg: rgba(21, 29, 46, 0.75);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --card-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  
+  --text-main: #f3f4f6;
+  --text-muted: #9ca3af;
+  --text-dim: #6b7280;
+
+  /* Default Color Scheme: Indigo */
+  --accent-primary: #6366f1;
+  --accent-primary-hover: #4f46e5;
+  --accent-glow: rgba(99, 102, 241, 0.35);
+  --accent-secondary: #ec4899;
+
+  --accent-success: #10b981;
+  --accent-warning: #f59e0b;
+  --accent-danger: #ef4444;
+  --accent-danger-bg: rgba(239, 68, 68, 0.12);
+
+  --input-bg: rgba(15, 22, 36, 0.6);
+  --input-border: rgba(255, 255, 255, 0.12);
+  --input-focus: #6366f1;
+
+  --item-bg: rgba(30, 41, 59, 0.4);
+  --item-border: rgba(255, 255, 255, 0.05);
+  --item-hover: rgba(30, 41, 59, 0.8);
+  
+  --font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+}
+
+/* Theme 1: Emerald Mint */
+[data-color-scheme="emerald"] {
+  --bg-gradient: radial-gradient(circle at 50% 0%, #064e3b 0%, #062016 75%);
+  --accent-primary: #10b981;
+  --accent-primary-hover: #059669;
+  --accent-glow: rgba(16, 185, 129, 0.35);
+  --accent-secondary: #06b6d4;
+  --input-focus: #10b981;
+}
+
+/* Theme 2: Royal Violet */
+[data-color-scheme="violet"] {
+  --bg-gradient: radial-gradient(circle at 50% 0%, #3b0764 0%, #0f051d 75%);
+  --accent-primary: #8b5cf6;
+  --accent-primary-hover: #7c3aed;
+  --accent-glow: rgba(139, 92, 246, 0.35);
+  --accent-secondary: #d946ef;
+  --input-focus: #8b5cf6;
+}
+
+/* Theme 3: Sunset Amber */
+[data-color-scheme="amber"] {
+  --bg-gradient: radial-gradient(circle at 50% 0%, #451a03 0%, #1c0a02 75%);
+  --accent-primary: #f59e0b;
+  --accent-primary-hover: #d97706;
+  --accent-glow: rgba(245, 158, 11, 0.35);
+  --accent-secondary: #f43f5e;
+  --input-focus: #f59e0b;
+}
+
+/* Theme 4: Deep Ocean Blue */
+[data-color-scheme="ocean"] {
+  --bg-gradient: radial-gradient(circle at 50% 0%, #0c4a6e 0%, #031c2e 75%);
+  --accent-primary: #0284c7;
+  --accent-primary-hover: #0369a1;
+  --accent-glow: rgba(2, 132, 199, 0.35);
+  --accent-secondary: #38bdf8;
+  --input-focus: #0284c7;
+}
+
+[data-theme="light"] {
+  --bg-color: #f8fafc;
+  --bg-gradient: radial-gradient(circle at 50% 0%, #e0e7ff 0%, #f8fafc 75%);
+  --card-bg: rgba(255, 255, 255, 0.85);
+  --card-border: rgba(99, 102, 241, 0.15);
+  --card-shadow: 0 20px 40px rgba(99, 102, 241, 0.08);
+
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --text-dim: #94a3b8;
+
+  --accent-primary: #4f46e5;
+  --accent-primary-hover: #4338ca;
+  --accent-glow: rgba(79, 70, 229, 0.2);
+
+  --input-bg: #ffffff;
+  --input-border: #cbd5e1;
+  --input-focus: #4f46e5;
+
+  --item-bg: #ffffff;
+  --item-border: #e2e8f0;
+  --item-hover: #f1f5f9;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  min-height: 100vh;
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  background-image: var(--bg-gradient);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  font-family: var(--font-family);
+  cursor: pointer;
+  border: none;
+  outline: none;
+  background: none;
+}
+
+input {
+  font-family: var(--font-family);
+  outline: none;
+}

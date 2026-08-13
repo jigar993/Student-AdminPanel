@@ -1,0 +1,7 @@
+"Job_ID","Company","Job_Title","Location","Required_Skills","Salary"
+"JOB300001","Acme Analytics","Data Analyst","Hyderabad","Python; SQL; Power BI; Excel","₹6.5 - ₹9.0 LPA"
+"JOB300002","TechNova Systems","Full Stack Engineer","Bengaluru","React; Node.js; MongoDB; SQL","₹8.0 - ₹12.0 LPA"
+"JOB300003","InfoMetrics","BI Engineer","Pune","Power BI; SQL; Excel; Tableau","₹7.0 - ₹10.5 LPA"
+"JOB300004","DataCraft AI","Junior Data Scientist","Bengaluru","Python; Machine Learning; SQL; Git","₹9.0 - ₹14.0 LPA"
+"JOB300005","CloudScale Inc","Frontend Developer","Remote","React; Git; HTML/CSS","₹6.0 - ₹8.5 LPA"
+"JOB300006","Apex Solutions","Database Engineer","Chennai","SQL; MongoDB; Python","₹7.5 - ₹11.0 LPA"
